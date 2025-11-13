@@ -8,24 +8,17 @@ import { DetailsEquipeComponent } from './Parents/details-equipe/details-equipe.
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { MaterialModule } from './material.modules';
 import { ReactiveFormsModule } from '@angular/forms';
-import { HttpClientModule } from '@angular/common/http';
+import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { Resolver } from './ResolverTeam/resolver';
 
-@NgModule({
-  declarations: [
-    AppComponent,
-    HomeComponent,
-    DetailsEquipeComponent
-  ],
-  imports: [
-    BrowserModule,
-    AppRoutingModule,
-    BrowserAnimationsModule,
-    MaterialModule,
-    ReactiveFormsModule,
-    HttpClientModule
-  ],
-  providers: [Resolver],
-  bootstrap: [AppComponent]
-})
+@NgModule({ declarations: [
+        AppComponent,
+        HomeComponent,
+        DetailsEquipeComponent
+    ],
+    bootstrap: [AppComponent], imports: [BrowserModule,
+        AppRoutingModule,
+        BrowserAnimationsModule,
+        MaterialModule,
+        ReactiveFormsModule], providers: [Resolver, provideHttpClient(withInterceptorsFromDi())] })
 export class AppModule { }

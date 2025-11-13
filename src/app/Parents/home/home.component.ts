@@ -5,9 +5,10 @@ import {map, startWith} from 'rxjs/operators';
 import { FdjServiceService } from 'src/Services/fdj-service.service';
 
 @Component({
-  selector: 'app-home',
-  templateUrl: './home.component.html',
-  styleUrls: ['./home.component.scss']
+    selector: 'app-home',
+    templateUrl: './home.component.html',
+    styleUrls: ['./home.component.scss'],
+    standalone: false
 })
 export class HomeComponent implements OnInit {
   options: string[] = [];

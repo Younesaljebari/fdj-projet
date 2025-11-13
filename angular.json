@@ -73,10 +73,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "application-fdj:build:production"
+              "buildTarget": "application-fdj:build:production"
             },
             "development": {
-              "browserTarget": "application-fdj:build:development"
+              "buildTarget": "application-fdj:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -84,7 +84,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "application-fdj:build"
+            "buildTarget": "application-fdj:build"
           }
         },
         "test": {
