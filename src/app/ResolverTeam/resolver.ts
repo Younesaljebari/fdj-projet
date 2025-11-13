@@ -1,10 +1,10 @@
 import { Injectable } from '@angular/core';
-import { ActivatedRoute, ActivatedRouteSnapshot, Resolve, RouterStateSnapshot } from "@angular/router";
+import { ActivatedRoute, ActivatedRouteSnapshot, RouterStateSnapshot } from "@angular/router";
 import { Observable, of} from 'rxjs';
 import { FdjServiceService } from 'src/Services/fdj-service.service';
 
 @Injectable()
-export class Resolver  implements Resolve<any[]> {
+export class Resolver   {
 
     constructor(private myService : FdjServiceService, private route : ActivatedRoute) {}
 

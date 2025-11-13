@@ -3,9 +3,10 @@ import { ActivatedRoute } from '@angular/router';
 import { map, Observable } from 'rxjs';
 
 @Component({
-  selector: 'app-details-equipe',
-  templateUrl: './details-equipe.component.html',
-  styleUrls: ['./details-equipe.component.scss']
+    selector: 'app-details-equipe',
+    templateUrl: './details-equipe.component.html',
+    styleUrls: ['./details-equipe.component.scss'],
+    standalone: false
 })
 export class DetailsEquipeComponent implements OnInit {
   teams$: Observable<any>

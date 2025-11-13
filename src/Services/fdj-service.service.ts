@@ -11,19 +11,19 @@ export class FdjServiceService {
   constructor(private http: HttpClient) { }
 
   getAllLeagues():Observable<any[]>{
-    return this.http.get<any[]>(`${environment.apiUrl}/all_leagues.php`).pipe(
+    return this.http.get<any>(`${environment.apiUrl}/all_leagues.php`).pipe(
       map((result => result['leagues'].map((item:any) => item['strLeague'])))
       )
   }
 
   getAllTeams(str :string):Observable<any[]>{
-    return this.http.get<any[]>(`${environment.apiUrl}/search_all_teams.php?l=${str}`).pipe(
+    return this.http.get<any>(`${environment.apiUrl}/search_all_teams.php?l=${str}`).pipe(
       map(r => r['teams'])
     )
   }
 
   getSearchTeam(str:string):Observable<any[]>{
-    return this.http.get<any[]>(`${environment.apiUrl}/searchteams.php?t=${str}`).pipe(
+    return this.http.get<any>(`${environment.apiUrl}/searchteams.php?t=${str}`).pipe(
       map(r => r['teams'])
     )
   }
